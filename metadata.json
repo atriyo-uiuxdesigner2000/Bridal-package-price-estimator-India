@@ -1,0 +1,6 @@
+{
+  "name": "SaajQuote",
+  "description": "Bridal & Salon Package Estimator and booking workspace for Indian brides, families, makeup artists, and boutique salons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
